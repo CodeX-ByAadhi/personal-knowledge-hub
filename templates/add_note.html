@@ -1,0 +1,25 @@
+{% extends "base.html" %}
+{% block content %}
+<h2>Add Knowledge Note</h2>
+<div class="card p-4 shadow-sm">
+<form method="post">
+    <div class="mb-3">
+        <label class="form-label">Title</label>
+        <input class="form-control" name="title" required>
+    </div>
+    <div class="mb-3">
+        <label class="form-label">Category</label>
+        <input class="form-control" name="category" placeholder="Java, Python, Database, Career..." required>
+    </div>
+    <div class="mb-3">
+        <label class="form-label">Tags</label>
+        <input class="form-control" name="tags" placeholder="spring boot, sql, flask">
+    </div>
+    <div class="mb-3">
+        <label class="form-label">Content</label>
+        <textarea class="form-control" name="content" rows="8" required></textarea>
+    </div>
+    <button class="btn btn-primary">Save Note</button>
+</form>
+</div>
+{% endblock %}

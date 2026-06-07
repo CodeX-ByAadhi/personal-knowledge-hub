@@ -1,0 +1,28 @@
+{% extends "base.html" %}
+{% block content %}
+<h2>Knowledge Notes</h2>
+<form class="row g-2 mb-3">
+    <div class="col-md-10">
+        <input class="form-control" name="q" placeholder="Search notes, tags, categories..." value="{{ query }}">
+    </div>
+    <div class="col-md-2">
+        <button class="btn btn-primary w-100">Search</button>
+    </div>
+</form>
+
+<div class="row g-3">
+{% for note in notes %}
+    <div class="col-md-6">
+        <div class="card note-card p-3">
+            <div class="d-flex justify-content-between">
+                <h5>{{ note.title }}</h5>
+                <span class="badge bg-dark">{{ note.category }}</span>
+            </div>
+            <p class="text-muted">{{ note.summary }}</p>
+            <p><strong>Tags:</strong> {{ note.tags }}</p>
+            <a href="/view/{{ note.id }}" class="btn btn-outline-primary btn-sm">View</a>
+        </div>
+    </div>
+{% endfor %}
+</div>
+{% endblock %}

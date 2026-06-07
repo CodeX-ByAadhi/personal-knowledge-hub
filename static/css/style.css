@@ -1,0 +1,38 @@
+body {
+    background: #f4f7fb;
+}
+.hero {
+    border-radius: 24px;
+    background: linear-gradient(135deg, #0f172a, #2563eb);
+    color: white;
+    box-shadow: 0 20px 40px rgba(0,0,0,.12);
+}
+.card {
+    border: none;
+    border-radius: 18px;
+}
+.stat {
+    padding: 28px;
+    box-shadow: 0 12px 30px rgba(0,0,0,.08);
+}
+.stat h6 {
+    color: #64748b;
+}
+.stat h2 {
+    font-weight: 800;
+    color: #2563eb;
+}
+.note-card {
+    min-height: 210px;
+    box-shadow: 0 12px 30px rgba(0,0,0,.08);
+    transition: .2s;
+}
+.note-card:hover {
+    transform: translateY(-4px);
+}
+.summary-box {
+    padding: 16px;
+    background: #eff6ff;
+    border-left: 5px solid #2563eb;
+    border-radius: 12px;
+}
